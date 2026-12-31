@@ -1,0 +1,14 @@
+{
+  "id": 300,
+  "slug": "hard-string-to-number",
+  "title": "String to Number",
+  "level": "hard",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Pig Fang",
+    "github": "g-plane"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": 268,
+  "slug": "easy-if",
+  "title": "If",
+  "level": "easy",
+  "tags": [
+    "utils"
+  ],
+  "related": [],
+  "author": {
+    "name": "Pavel Glushkov",
+    "github": "pashutk"
+  }
+}

@@ -1,0 +1,16 @@
+Fusionnez deux types en un nouveau. Les clés du second type remplacent celles du premier.
+
+Par exemple
+
+```ts
+type foo = {
+  name: string
+  age: string
+}
+type coo = {
+  age: number
+  sex: string
+}
+
+type Result = Merge<foo, coo> // expected to be {name: string, age: number, sex: string}
+```

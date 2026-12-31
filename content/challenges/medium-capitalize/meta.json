@@ -1,0 +1,14 @@
+{
+  "id": 110,
+  "slug": "medium-capitalize",
+  "title": "Capitalize",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 533,
+  "slug": "easy-concat",
+  "title": "Concat",
+  "level": "easy",
+  "tags": [
+    "array"
+  ],
+  "related": [
+    3057,
+    3060
+  ],
+  "author": {
+    "name": "Andrey Krasovsky",
+    "github": "bre30kra69cs"
+  }
+}

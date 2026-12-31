@@ -1,0 +1,1 @@
+ایک ٹائپ لکھیں جو جانچے کہ [سوڈوکو](https://en.wikipedia.org/wiki/Sudoku) حل ہو گیا ہے یا نہیں۔ یہ TypeHero کے Advent of TypeScript 2023 (دن 22) کے ایک [چیلنج](https://typehero.dev/challenge/sudoku) پر مبنی ہے۔ ایسے زبردست چیلنج سوچنے پر انہیں داد!

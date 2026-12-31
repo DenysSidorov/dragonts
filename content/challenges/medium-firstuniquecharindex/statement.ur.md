@@ -1,0 +1,1 @@
+سٹرنگ s دی گئی ہے، اس میں پہلا ایسا حرف ڈھونڈیں جو دہرایا نہیں گیا اور اس کا انڈیکس لوٹائیں۔ اگر نہ ہو تو -1 لوٹائیں۔ ([leetcode 387](https://leetcode.com/problems/first-unique-character-in-a-string/) سے متاثر)

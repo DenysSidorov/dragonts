@@ -1,0 +1,17 @@
+{
+  "id": 3057,
+  "slug": "easy-push",
+  "title": "Push",
+  "level": "easy",
+  "tags": [
+    "array"
+  ],
+  "related": [
+    533,
+    3060
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

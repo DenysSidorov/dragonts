@@ -1,0 +1,16 @@
+{
+  "id": 9616,
+  "slug": "medium-parse-url-params",
+  "title": "Parse URL Params",
+  "level": "medium",
+  "tags": [
+    "infer",
+    "string",
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anderson. J",
+    "github": "andersonjoseph"
+  }
+}

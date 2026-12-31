@@ -1,0 +1,15 @@
+{
+  "id": 1290,
+  "slug": "hard-pinia",
+  "title": "Pinia",
+  "level": "hard",
+  "tags": [
+    "this",
+    "vue"
+  ],
+  "related": [],
+  "author": {
+    "name": "Pig Fang",
+    "github": "g-plane"
+  }
+}

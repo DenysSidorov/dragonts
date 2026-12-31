@@ -1,0 +1,1 @@
+एक टाइप लिखें, जो जाँचे कि [सुडोकू](https://en.wikipedia.org/wiki/Sudoku) हल हो गया है। यह TypeHero के Advent of TypeScript 2023 (दिन 22) की एक [चुनौती](https://typehero.dev/challenge/sudoku) पर आधारित है। इतनी बढ़िया चुनौती सोचने के लिए उन्हें शाबाशी!

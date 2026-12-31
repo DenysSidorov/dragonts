@@ -1,0 +1,15 @@
+{
+  "id": 529,
+  "slug": "medium-absolute",
+  "title": "Absolute",
+  "level": "medium",
+  "tags": [
+    "math",
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Andrey Krasovsky",
+    "github": "bre30kra69cs"
+  }
+}

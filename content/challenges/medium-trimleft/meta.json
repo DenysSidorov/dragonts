@@ -1,0 +1,17 @@
+{
+  "id": 106,
+  "slug": "medium-trimleft",
+  "title": "Trim Left",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [
+    108,
+    4803
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

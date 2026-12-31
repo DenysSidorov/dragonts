@@ -1,0 +1,15 @@
+{
+  "id": 55,
+  "slug": "hard-union-to-intersection",
+  "title": "Union to Intersection",
+  "level": "hard",
+  "tags": [
+    "utils",
+    "infer"
+  ],
+  "related": [],
+  "author": {
+    "name": "Zheeeng",
+    "github": "zheeeng"
+  }
+}

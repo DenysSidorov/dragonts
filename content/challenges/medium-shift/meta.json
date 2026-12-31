@@ -1,0 +1,16 @@
+{
+  "id": 3062,
+  "slug": "medium-shift",
+  "title": "Shift",
+  "level": "medium",
+  "tags": [
+    "array"
+  ],
+  "related": [
+    16
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

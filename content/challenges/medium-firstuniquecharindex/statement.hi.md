@@ -1,0 +1,1 @@
+स्ट्रिंग s दी गई है। उसमें पहला ऐसा अक्षर खोजें जो दोहराया न गया हो, और उसका इंडेक्स लौटाएँ। अगर ऐसा अक्षर न हो, तो -1 लौटाएँ। ([leetcode 387](https://leetcode.com/problems/first-unique-character-in-a-string/) से प्रेरित)

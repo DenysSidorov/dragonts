@@ -1,0 +1,21 @@
+{
+  "id": 21220,
+  "slug": "medium-permutations-of-tuple",
+  "title": "Permutations of Tuple",
+  "level": "medium",
+  "tags": [
+    "union",
+    "tuple",
+    "conditional type",
+    "recursion"
+  ],
+  "related": [
+    296,
+    4260,
+    8767
+  ],
+  "author": {
+    "name": "null",
+    "github": "gaac510"
+  }
+}

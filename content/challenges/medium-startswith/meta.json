@@ -1,0 +1,16 @@
+{
+  "id": 2688,
+  "slug": "medium-startswith",
+  "title": "StartsWith",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [
+    2693
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": 9775,
+  "slug": "hard-capitalize-nest-object-keys",
+  "title": "Capitalize Nest Object Keys",
+  "level": "hard",
+  "tags": [
+    "object",
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "MayanDev",
+    "github": "Mayandev"
+  }
+}

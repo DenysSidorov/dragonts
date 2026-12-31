@@ -1,0 +1,18 @@
+{
+  "id": 4484,
+  "slug": "medium-istuple",
+  "title": "IsTuple",
+  "level": "medium",
+  "tags": [
+    "tuple"
+  ],
+  "related": [
+    1042,
+    1097,
+    223
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

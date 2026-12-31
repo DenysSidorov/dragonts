@@ -1,0 +1,17 @@
+{
+  "id": 2822,
+  "slug": "hard-split",
+  "title": "Split",
+  "level": "hard",
+  "tags": [
+    "string",
+    "split",
+    "array",
+    "tuple"
+  ],
+  "related": [],
+  "author": {
+    "name": "Andrea Simone Costa",
+    "github": "jfet97"
+  }
+}

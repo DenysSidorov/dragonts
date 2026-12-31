@@ -1,0 +1,10 @@
+按指定的深度递归展平数组。
+
+例如：
+
+```typescript
+type a = FlattenDepth<[1, 2, [3, 4], [[[5]]]], 2> // [1, 2, 3, 4, [5]]. flattern 2 times
+type b = FlattenDepth<[1, 2, [3, 4], [[[5]]]]> // [1, 2, 3, 4, [[5]]]. Depth defaults to be 1
+```
+
+如果提供了深度，则保证它是正整数。

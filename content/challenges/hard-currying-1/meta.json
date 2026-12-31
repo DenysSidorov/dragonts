@@ -1,0 +1,18 @@
+{
+  "id": 17,
+  "slug": "hard-currying-1",
+  "title": "Currying 1",
+  "level": "hard",
+  "tags": [
+    "array"
+  ],
+  "related": [
+    14,
+    16,
+    462
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

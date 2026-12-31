@@ -1,0 +1,1 @@
+Implementa el tipo `Filter<T, Predicate>`. Aquí `T` es un array y `Predicate` es un tipo primitivo o una unión de tipos primitivos. El resultado debe ser un array que contenga solo los elementos cuyos tipos están incluidos en `Predicate`.

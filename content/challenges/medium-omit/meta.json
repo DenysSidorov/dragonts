@@ -1,0 +1,17 @@
+{
+  "id": 3,
+  "slug": "medium-omit",
+  "title": "Omit",
+  "level": "medium",
+  "tags": [
+    "union",
+    "built-in"
+  ],
+  "related": [
+    4
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

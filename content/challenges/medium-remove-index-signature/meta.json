@@ -1,0 +1,14 @@
+{
+  "id": 1367,
+  "slug": "medium-remove-index-signature",
+  "title": "Remove Index Signature",
+  "level": "medium",
+  "tags": [
+    "object-keys"
+  ],
+  "related": [],
+  "author": {
+    "name": "hiroya iizuka",
+    "github": "hiroyaiizuka"
+  }
+}

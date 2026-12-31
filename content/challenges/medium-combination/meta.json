@@ -1,0 +1,18 @@
+{
+  "id": 8767,
+  "slug": "medium-combination",
+  "title": "Combination",
+  "level": "medium",
+  "tags": [
+    "array",
+    "application",
+    "string"
+  ],
+  "related": [
+    296
+  ],
+  "author": {
+    "name": "Homyee King",
+    "github": "HomyeeKing"
+  }
+}

@@ -1,0 +1,1 @@
+À partir d’une `union de types` et d’un `tableau de paires de types` à remplacer (`[[string, number], [Date, null]]`), renvoyez une nouvelle union où les remplacements indiqués par les `paires de types` sont effectués.

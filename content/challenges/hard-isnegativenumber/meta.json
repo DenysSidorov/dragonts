@@ -1,0 +1,15 @@
+{
+  "id": 25747,
+  "slug": "hard-isnegativenumber",
+  "title": "IsNegativeNumber",
+  "level": "hard",
+  "tags": [
+    "number",
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "andrew jarrett",
+    "github": "ahrjarrett"
+  }
+}

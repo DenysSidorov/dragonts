@@ -1,0 +1,16 @@
+{
+  "id": 2693,
+  "slug": "medium-endswith",
+  "title": "EndsWith",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [
+    2688
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

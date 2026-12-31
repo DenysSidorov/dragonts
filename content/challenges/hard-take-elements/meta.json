@@ -1,0 +1,16 @@
+{
+  "id": 34286,
+  "slug": "hard-take-elements",
+  "title": "Take Elements",
+  "level": "hard",
+  "tags": [
+    "array"
+  ],
+  "related": [
+    216
+  ],
+  "author": {
+    "name": "Eirik Måseidvåg",
+    "github": "Eirmas"
+  }
+}

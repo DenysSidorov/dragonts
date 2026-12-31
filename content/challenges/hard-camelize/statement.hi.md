@@ -1,0 +1,16 @@
+Camelize बनाएँ, जो ऑब्जेक्ट को snake_case से camelCase में बदले
+
+```ts
+Camelize<{
+  some_prop: string, 
+  prop: { another_prop: string },
+  array: [{ snake_case: string }]
+}>
+
+// expected to be
+// {
+//   someProp: string, 
+//   prop: { anotherProp: string },
+//   array: [{ snakeCase: string }]
+// }
+```

@@ -1,0 +1,15 @@
+{
+  "id": 25270,
+  "slug": "medium-transpose",
+  "title": "Transpose",
+  "level": "medium",
+  "tags": [
+    "array",
+    "math"
+  ],
+  "related": [],
+  "author": {
+    "name": "Apollo Wayne",
+    "github": "Shinerising"
+  }
+}

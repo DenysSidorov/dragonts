@@ -1,0 +1,17 @@
+{
+  "id": 2070,
+  "slug": "medium-drop-char",
+  "title": "Drop Char",
+  "level": "medium",
+  "tags": [
+    "template-literal",
+    "infer"
+  ],
+  "related": [
+    2059
+  ],
+  "author": {
+    "name": "CaptainOfPhB",
+    "github": "CaptainOfPhB"
+  }
+}

@@ -1,0 +1,12 @@
+Typez la fonction `PromiseAll`, qui accepte un tableau d’objets PromiseLike ; la valeur renvoyée doit être `Promise<T>`, où `T` est le tableau des résultats résolus.
+
+```ts
+const promise1 = Promise.resolve(3);
+const promise2 = 42;
+const promise3 = new Promise<string>((resolve, reject) => {
+  setTimeout(resolve, 100, 'foo');
+});
+
+// expected to be `Promise<[number, 42, string]>`
+const p = PromiseAll([promise1, promise2, promise3] as const)
+```

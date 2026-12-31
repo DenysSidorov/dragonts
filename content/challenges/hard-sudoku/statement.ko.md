@@ -1,0 +1,1 @@
+[스도쿠](https://en.wikipedia.org/wiki/Sudoku) 게임이 풀렸는지 검증하는 타입을 작성하세요. TypeHero의 Advent of TypeScript 2023(22일 차)에 나온 [문제](https://typehero.dev/challenge/sudoku)를 바탕으로 합니다. 이렇게 멋진 문제를 생각해 낸 분들께 박수를 보냅니다!

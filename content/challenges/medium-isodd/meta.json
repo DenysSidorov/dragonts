@@ -1,0 +1,14 @@
+{
+  "id": 30301,
+  "slug": "medium-isodd",
+  "title": "IsOdd",
+  "level": "medium",
+  "tags": [
+    "string"
+  ],
+  "related": [],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

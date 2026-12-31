@@ -1,0 +1,15 @@
+{
+  "id": 19458,
+  "slug": "hard-snakecase",
+  "title": "SnakeCase",
+  "level": "hard",
+  "tags": [
+    "template-literal",
+    "string"
+  ],
+  "related": [],
+  "author": {
+    "name": "Gabriel Vergnaud",
+    "github": "gvergnaud"
+  }
+}

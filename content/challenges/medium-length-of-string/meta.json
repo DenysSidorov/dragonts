@@ -1,0 +1,14 @@
+{
+  "id": 298,
+  "slug": "medium-length-of-string",
+  "title": "Length of String",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Pig Fang",
+    "github": "g-plane"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": 730,
+  "slug": "hard-union-to-tuple",
+  "title": "Union to Tuple",
+  "level": "hard",
+  "tags": [
+    "union",
+    "tuple",
+    "infer"
+  ],
+  "related": [
+    10,
+    11,
+    55,
+    472,
+    3188
+  ],
+  "author": {
+    "name": "Sg",
+    "github": "suica"
+  }
+}

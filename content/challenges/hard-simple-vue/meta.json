@@ -1,0 +1,18 @@
+{
+  "id": 6,
+  "slug": "hard-simple-vue",
+  "title": "Simple Vue",
+  "level": "hard",
+  "tags": [
+    "this",
+    "application",
+    "vue"
+  ],
+  "related": [
+    213
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": 741,
+  "slug": "extreme-sort",
+  "title": "Sort",
+  "level": "extreme",
+  "tags": [
+    "infer",
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "Sg",
+    "github": "suica"
+  }
+}

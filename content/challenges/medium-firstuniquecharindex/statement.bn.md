@@ -1,0 +1,1 @@
+স্ট্রিং s দেওয়া আছে। তাতে প্রথম অপুনরাবৃত্ত অক্ষর খুঁজে তার ইনডেক্স ফেরত দিন। না থাকলে -1 ফেরত দিন। ([leetcode 387](https://leetcode.com/problems/first-unique-character-in-a-string/) থেকে অনুপ্রাণিত)

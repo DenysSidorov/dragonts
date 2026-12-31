@@ -1,0 +1,19 @@
+{
+  "id": 11,
+  "slug": "easy-tuple-to-object",
+  "title": "Tuple to Object",
+  "level": "easy",
+  "tags": [
+    "object-keys"
+  ],
+  "related": [
+    10,
+    472,
+    730,
+    3188
+  ],
+  "author": {
+    "name": "sinoon",
+    "github": "sinoon"
+  }
+}

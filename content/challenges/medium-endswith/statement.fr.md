@@ -1,0 +1,9 @@
+Implémentez `EndsWith<T, U>`, qui prend deux types chaîne exacts et indique si `T` se termine par `U`
+
+Par exemple :
+
+```typescript
+type a = EndsWith<'abc', 'bc'> // expected to be true
+type b = EndsWith<'abc', 'abc'> // expected to be true
+type c = EndsWith<'abc', 'd'> // expected to be false
+```

@@ -1,0 +1,14 @@
+{
+  "id": 151,
+  "slug": "extreme-query-string-parser",
+  "title": "Query String Parser",
+  "level": "extreme",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Pig Fang",
+    "github": "g-plane"
+  }
+}

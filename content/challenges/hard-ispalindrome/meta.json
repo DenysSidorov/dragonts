@@ -1,0 +1,14 @@
+{
+  "id": 4037,
+  "slug": "hard-ispalindrome",
+  "title": "IsPalindrome",
+  "level": "hard",
+  "tags": [
+    "string"
+  ],
+  "related": [],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

@@ -1,0 +1,9 @@
+نفّذ النوع العام المدمج Parameters<T> دون استخدامه.
+
+على سبيل المثال:
+
+```ts
+const foo = (arg1: string, arg2: number): void => {}
+
+type FunctionParamsType = MyParameters<typeof foo> // [arg1: string, arg2: number]
+```

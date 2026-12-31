@@ -1,0 +1,7 @@
+Implementa la versión de tipos de ```Array.unshift```
+
+Por ejemplo:
+
+```typescript
+type Result = Unshift<[1, 2], 0> // [0, 1, 2]
+```

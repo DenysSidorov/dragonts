@@ -1,0 +1,15 @@
+{
+  "id": 20,
+  "slug": "medium-promise-all",
+  "title": "Promise.all",
+  "level": "medium",
+  "tags": [
+    "array",
+    "promise"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

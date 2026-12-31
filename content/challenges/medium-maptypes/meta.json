@@ -1,0 +1,16 @@
+{
+  "id": 5821,
+  "slug": "medium-maptypes",
+  "title": "MapTypes",
+  "level": "medium",
+  "tags": [
+    "map",
+    "object",
+    "utils"
+  ],
+  "related": [],
+  "author": {
+    "name": "Krzysztof \"Wokay\" Łokaj",
+    "github": "wokayme"
+  }
+}

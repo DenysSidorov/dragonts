@@ -1,0 +1,16 @@
+{
+  "id": 27932,
+  "slug": "medium-mergeall",
+  "title": "MergeAll",
+  "level": "medium",
+  "tags": [
+    "object",
+    "array",
+    "union"
+  ],
+  "related": [],
+  "author": {
+    "name": "scarf",
+    "github": "scarf005"
+  }
+}

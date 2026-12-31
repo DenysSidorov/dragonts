@@ -1,0 +1,16 @@
+{
+  "id": 14080,
+  "slug": "hard-fizzbuzz",
+  "title": "FizzBuzz",
+  "level": "hard",
+  "tags": [
+    "array",
+    "math",
+    "infer"
+  ],
+  "related": [],
+  "author": {
+    "name": "Lee Crosby",
+    "github": "Cygnut"
+  }
+}

@@ -1,0 +1,1 @@
+À partir d’une chaîne s, trouvez-y le premier caractère non répété et renvoyez son index. S’il n’existe pas, renvoyez -1. (Inspiré de [leetcode 387](https://leetcode.com/problems/first-unique-character-in-a-string/))

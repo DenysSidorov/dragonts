@@ -1,0 +1,1 @@
+اكتب نوعًا يتحقق من أن لغز [Sudoku](https://en.wikipedia.org/wiki/Sudoku) محلول. هذا التحدي مبني على [تحدٍّ](https://typehero.dev/challenge/sudoku) من Advent of TypeScript 2023 (اليوم 22) من TypeHero. كل التقدير لهم على ابتكار تحديات رائعة كهذه!

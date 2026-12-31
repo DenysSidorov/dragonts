@@ -1,0 +1,14 @@
+{
+  "id": 9286,
+  "slug": "medium-firstuniquecharindex",
+  "title": "FirstUniqueCharIndex",
+  "level": "medium",
+  "tags": [
+    "string"
+  ],
+  "related": [],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

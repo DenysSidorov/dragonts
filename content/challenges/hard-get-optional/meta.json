@@ -1,0 +1,17 @@
+{
+  "id": 59,
+  "slug": "hard-get-optional",
+  "title": "Get Optional",
+  "level": "hard",
+  "tags": [
+    "utils",
+    "infer"
+  ],
+  "related": [
+    57
+  ],
+  "author": {
+    "name": "Zheeeng",
+    "github": "zheeeng"
+  }
+}

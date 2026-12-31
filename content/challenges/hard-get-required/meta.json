@@ -1,0 +1,17 @@
+{
+  "id": 57,
+  "slug": "hard-get-required",
+  "title": "Get Required",
+  "level": "hard",
+  "tags": [
+    "utils",
+    "infer"
+  ],
+  "related": [
+    59
+  ],
+  "author": {
+    "name": "Zheeeng",
+    "github": "zheeeng"
+  }
+}

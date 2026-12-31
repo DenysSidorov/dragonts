@@ -1,0 +1,19 @@
+{
+  "id": 1042,
+  "slug": "medium-isnever",
+  "title": "IsNever",
+  "level": "medium",
+  "tags": [
+    "union",
+    "utils"
+  ],
+  "related": [
+    1097,
+    223,
+    4484
+  ],
+  "author": {
+    "name": "hiroya iizuka",
+    "github": "hiroyaiizuka"
+  }
+}

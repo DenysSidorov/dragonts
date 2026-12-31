@@ -1,0 +1,1 @@
+Implémentez le type `Filter<T, Predicate>`. Ici, `T` est un tableau et `Predicate` un type primitif ou une union de types primitifs. Le résultat doit être un tableau ne contenant que les éléments dont le type est inclus dans `Predicate`.

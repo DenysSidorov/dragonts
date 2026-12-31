@@ -1,0 +1,16 @@
+{
+  "id": 2852,
+  "slug": "medium-omitbytype",
+  "title": "OmitByType",
+  "level": "medium",
+  "tags": [
+    "object"
+  ],
+  "related": [
+    2595
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

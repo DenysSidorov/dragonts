@@ -1,0 +1,16 @@
+{
+  "id": 27133,
+  "slug": "medium-square",
+  "title": "Square",
+  "level": "medium",
+  "tags": [
+    "tuple",
+    "array",
+    "math"
+  ],
+  "related": [],
+  "author": {
+    "name": "null",
+    "github": "aswinsvijay"
+  }
+}

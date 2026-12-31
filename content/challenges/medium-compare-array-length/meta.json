@@ -1,0 +1,15 @@
+{
+  "id": 34007,
+  "slug": "medium-compare-array-length",
+  "title": "Compare Array Length",
+  "level": "medium",
+  "tags": [
+    "recursion",
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "alviner",
+    "github": "ScriptBloom"
+  }
+}

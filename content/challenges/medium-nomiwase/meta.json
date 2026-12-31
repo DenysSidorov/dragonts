@@ -1,0 +1,16 @@
+{
+  "id": 4260,
+  "slug": "medium-nomiwase",
+  "title": "AllCombinations",
+  "level": "medium",
+  "tags": [
+    "template-literal",
+    "infer",
+    "union"
+  ],
+  "related": [],
+  "author": {
+    "name": "蛭子屋双六",
+    "github": "sugoroku-y"
+  }
+}

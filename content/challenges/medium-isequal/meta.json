@@ -1,0 +1,14 @@
+{
+  "id": 19749,
+  "slug": "medium-isequal",
+  "title": "IsEqual",
+  "level": "medium",
+  "tags": [
+    "utils"
+  ],
+  "related": [],
+  "author": {
+    "name": "Takahiro Kato",
+    "github": "doz13189"
+  }
+}

@@ -1,0 +1,1 @@
+Напишіть тип, який перевіряє, що гру [судоку](https://en.wikipedia.org/wiki/Sudoku) розв’язано. Основа — [задача](https://typehero.dev/challenge/sudoku) з Advent of TypeScript 2023 від TypeHero (день 22). Дякуємо їм за таку чудову задачу!

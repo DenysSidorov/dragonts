@@ -1,0 +1,15 @@
+{
+  "id": 734,
+  "slug": "extreme-inclusive-range",
+  "title": "Inclusive Range",
+  "level": "extreme",
+  "tags": [
+    "infer",
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "Sg",
+    "github": "suica"
+  }
+}

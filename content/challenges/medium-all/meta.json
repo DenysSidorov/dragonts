@@ -1,0 +1,14 @@
+{
+  "id": 18142,
+  "slug": "medium-all",
+  "title": "All",
+  "level": "medium",
+  "tags": [
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "cutefcc",
+    "github": "cutefcc"
+  }
+}

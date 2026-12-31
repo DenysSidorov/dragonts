@@ -1,0 +1,15 @@
+{
+  "id": 30958,
+  "slug": "medium-pascals-triangle",
+  "title": "Pascal's triangle",
+  "level": "medium",
+  "tags": [
+    "array",
+    "math"
+  ],
+  "related": [],
+  "author": {
+    "name": "Aswin S Vijay",
+    "github": "aswinsvijay"
+  }
+}

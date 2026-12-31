@@ -1,0 +1,1 @@
+Escreva um tipo que verifica se um jogo de [Sudoku](https://en.wikipedia.org/wiki/Sudoku) está resolvido. Ele se baseia em um [desafio](https://typehero.dev/challenge/sudoku) do Advent of TypeScript 2023, da TypeHero (dia 22). Parabéns a eles por pensarem em um desafio tão bom!

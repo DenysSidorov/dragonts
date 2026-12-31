@@ -1,0 +1,15 @@
+{
+  "id": 531,
+  "slug": "medium-string-to-union",
+  "title": "String to Union",
+  "level": "medium",
+  "tags": [
+    "union",
+    "string"
+  ],
+  "related": [],
+  "author": {
+    "name": "Andrey Krasovsky",
+    "github": "bre30kra69cs"
+  }
+}

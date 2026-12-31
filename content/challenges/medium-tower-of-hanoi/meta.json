@@ -1,0 +1,14 @@
+{
+  "id": 30430,
+  "slug": "medium-tower-of-hanoi",
+  "title": "Tower of hanoi",
+  "level": "medium",
+  "tags": [
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "null",
+    "github": "aswinsvijay"
+  }
+}

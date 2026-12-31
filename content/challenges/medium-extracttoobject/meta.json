@@ -1,0 +1,14 @@
+{
+  "id": 29650,
+  "slug": "medium-extracttoobject",
+  "title": "ExtractToObject",
+  "level": "medium",
+  "tags": [
+    "object"
+  ],
+  "related": [],
+  "author": {
+    "name": "Maxim Bazuev",
+    "github": "bazuka5801"
+  }
+}

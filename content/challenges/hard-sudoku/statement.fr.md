@@ -1,0 +1,1 @@
+Écrivez un type qui vérifie qu’une grille de [sudoku](https://en.wikipedia.org/wiki/Sudoku) est résolue. Il s’inspire d’un [défi](https://typehero.dev/challenge/sudoku) de l’Advent of TypeScript 2023 de TypeHero (jour 22). Bravo à eux d’avoir imaginé un si beau défi !

@@ -1,0 +1,15 @@
+{
+  "id": 274,
+  "slug": "extreme-integers-comparator",
+  "title": "Integers Comparator",
+  "level": "extreme",
+  "tags": [
+    "template-literal",
+    "math"
+  ],
+  "related": [],
+  "author": {
+    "name": "Pig Fang",
+    "github": "g-plane"
+  }
+}

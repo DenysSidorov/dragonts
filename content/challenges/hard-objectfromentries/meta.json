@@ -1,0 +1,16 @@
+{
+  "id": 2949,
+  "slug": "hard-objectfromentries",
+  "title": "ObjectFromEntries",
+  "level": "hard",
+  "tags": [
+    "object"
+  ],
+  "related": [
+    55
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

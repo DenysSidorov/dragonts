@@ -1,0 +1,17 @@
+{
+  "id": 2059,
+  "slug": "hard-drop-string",
+  "title": "Drop String",
+  "level": "hard",
+  "tags": [
+    "template-literal",
+    "infer"
+  ],
+  "related": [
+    2070
+  ],
+  "author": {
+    "name": "CaptainOfPhB",
+    "github": "CaptainOfPhB"
+  }
+}

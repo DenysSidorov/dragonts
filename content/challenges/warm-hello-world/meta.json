@@ -1,0 +1,12 @@
+{
+  "id": 13,
+  "slug": "warm-hello-world",
+  "title": "Hello World",
+  "level": "warm",
+  "tags": [],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

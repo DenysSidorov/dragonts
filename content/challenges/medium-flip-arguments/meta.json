@@ -1,0 +1,16 @@
+{
+  "id": 3196,
+  "slug": "medium-flip-arguments",
+  "title": "Flip Arguments",
+  "level": "medium",
+  "tags": [
+    "arguments"
+  ],
+  "related": [
+    3192
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

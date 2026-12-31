@@ -1,0 +1,14 @@
+{
+  "id": 29785,
+  "slug": "medium-deep-omit",
+  "title": "Deep Omit",
+  "level": "medium",
+  "tags": [
+    "omit object-keys deep"
+  ],
+  "related": [],
+  "author": {
+    "name": "bowen",
+    "github": "jiaowoxiaobala"
+  }
+}

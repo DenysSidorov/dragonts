@@ -1,0 +1,1 @@
+Dada una secuencia de letras en un `string`, por ejemplo `AAABCCXXXXXXY`, devuelve la cadena codificada por longitud de series (run-length encoding): `3AB2C6XY`. Crea también un decodificador para esa cadena.

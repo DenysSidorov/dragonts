@@ -1,0 +1,15 @@
+{
+  "id": 2,
+  "slug": "medium-return-type",
+  "title": "Get Return Type",
+  "level": "medium",
+  "tags": [
+    "infer",
+    "built-in"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

@@ -1,0 +1,1 @@
+Dada uma sequência de letras em uma `string`, por exemplo `AAABCCXXXXXXY`, retorne a string codificada por comprimento de sequência (run-length encoding) `3AB2C6XY`. Faça também um decodificador para essa string.

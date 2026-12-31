@@ -1,0 +1,15 @@
+{
+  "id": 5,
+  "slug": "extreme-readonly-keys",
+  "title": "Get Readonly Keys",
+  "level": "extreme",
+  "tags": [
+    "utils",
+    "object-keys"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

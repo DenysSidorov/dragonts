@@ -1,0 +1,15 @@
+{
+  "id": 17973,
+  "slug": "medium-deepmutable",
+  "title": "DeepMutable",
+  "level": "medium",
+  "tags": [
+    "readonly",
+    "deep"
+  ],
+  "related": [],
+  "author": {
+    "name": "cutefcc",
+    "github": "cutefcc"
+  }
+}

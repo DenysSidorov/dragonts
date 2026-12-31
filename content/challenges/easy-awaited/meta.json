@@ -1,0 +1,15 @@
+{
+  "id": 189,
+  "slug": "easy-awaited",
+  "title": "Awaited",
+  "level": "easy",
+  "tags": [
+    "promise",
+    "built-in"
+  ],
+  "related": [],
+  "author": {
+    "name": "sinoon",
+    "github": "sinoon"
+  }
+}

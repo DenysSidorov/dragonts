@@ -1,0 +1,1 @@
+Dada una cadena s, encuentra su primer carácter no repetido y devuelve su índice. Si no existe, devuelve -1. (Inspirado en [leetcode 387](https://leetcode.com/problems/first-unique-character-in-a-string/))

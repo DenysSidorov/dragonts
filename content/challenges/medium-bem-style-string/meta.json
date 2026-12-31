@@ -1,0 +1,16 @@
+{
+  "id": 3326,
+  "slug": "medium-bem-style-string",
+  "title": "BEM style string",
+  "level": "medium",
+  "tags": [
+    "template-literal",
+    "union",
+    "tuple"
+  ],
+  "related": [],
+  "author": {
+    "name": "Songhn",
+    "github": "songhn233"
+  }
+}

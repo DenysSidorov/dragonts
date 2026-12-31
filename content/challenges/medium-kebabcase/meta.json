@@ -1,0 +1,16 @@
+{
+  "id": 612,
+  "slug": "medium-kebabcase",
+  "title": "KebabCase",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [
+    114
+  ],
+  "author": {
+    "name": "Johnson Chu",
+    "github": "johnsoncodehk"
+  }
+}

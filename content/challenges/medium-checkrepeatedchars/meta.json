@@ -1,0 +1,15 @@
+{
+  "id": 9142,
+  "slug": "medium-checkrepeatedchars",
+  "title": "CheckRepeatedChars",
+  "level": "medium",
+  "tags": [
+    "union",
+    "string"
+  ],
+  "related": [],
+  "author": {
+    "name": "Hong",
+    "github": "RThong"
+  }
+}

@@ -1,0 +1,1 @@
+Напишите тип, который проверяет, что [судоку](https://en.wikipedia.org/wiki/Sudoku) решено. Основа — [задача](https://typehero.dev/challenge/sudoku) из Advent of TypeScript 2023 от TypeHero (день 22). Спасибо им за такую отличную задачу!

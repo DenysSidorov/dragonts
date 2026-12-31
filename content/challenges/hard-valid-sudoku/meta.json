@@ -1,0 +1,16 @@
+{
+  "id": 35314,
+  "slug": "hard-valid-sudoku",
+  "title": "Valid Sudoku",
+  "level": "hard",
+  "tags": [
+    "array",
+    "math",
+    "game"
+  ],
+  "related": [],
+  "author": {
+    "name": "Apollo Wayne",
+    "github": "Shinerising"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": 545,
+  "slug": "hard-printf",
+  "title": "printf",
+  "level": "hard",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "null",
+    "github": "Bestmain-YS"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": 216,
+  "slug": "extreme-slice",
+  "title": "Slice",
+  "level": "extreme",
+  "tags": [
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

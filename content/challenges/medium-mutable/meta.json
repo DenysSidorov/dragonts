@@ -1,0 +1,15 @@
+{
+  "id": 2793,
+  "slug": "medium-mutable",
+  "title": "Mutable",
+  "level": "medium",
+  "tags": [
+    "readonly",
+    "object-keys"
+  ],
+  "related": [],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

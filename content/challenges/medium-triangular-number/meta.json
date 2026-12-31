@@ -1,0 +1,16 @@
+{
+  "id": 27152,
+  "slug": "medium-triangular-number",
+  "title": "Triangular number",
+  "level": "medium",
+  "tags": [
+    "tuple",
+    "array",
+    "math"
+  ],
+  "related": [],
+  "author": {
+    "name": "null",
+    "github": "aswinsvijay"
+  }
+}

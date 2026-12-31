@@ -1,0 +1,14 @@
+{
+  "id": 5140,
+  "slug": "medium-trunc",
+  "title": "Trunc",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

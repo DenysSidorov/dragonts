@@ -1,0 +1,23 @@
+ユーティリティ型 `Pick` を拡張した型 DeepPick を実装してください。この型は 2 つの引数を取ります。
+
+例:
+
+```ts
+type obj = {
+  name: 'hoge', 
+  age: 20,
+  friend: {
+    name: 'fuga',
+    age: 30,
+    family: {
+      name: 'baz',  
+      age: 1 
+    }
+  }
+}
+
+type T1 = DeepPick<obj, 'name'>   // { name : 'hoge' }
+type T2 = DeepPick<obj, 'name' | 'friend.name'>  // { name : 'hoge' } & { friend: { name: 'fuga' }}
+type T3 = DeepPick<obj, 'name' | 'friend.name' |  'friend.family.name'>  // { name : 'hoge' } &  { friend: { name: 'fuga' }} & { friend: { family: { name: 'baz' }}}
+
+```

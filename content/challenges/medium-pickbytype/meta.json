@@ -1,0 +1,16 @@
+{
+  "id": 2595,
+  "slug": "medium-pickbytype",
+  "title": "PickByType",
+  "level": "medium",
+  "tags": [
+    "object"
+  ],
+  "related": [
+    2852
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": 119,
+  "slug": "medium-replaceall",
+  "title": "ReplaceAll",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

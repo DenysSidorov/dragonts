@@ -1,0 +1,14 @@
+{
+  "id": 10969,
+  "slug": "medium-integer",
+  "title": "Integer",
+  "level": "medium",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "HuaBing",
+    "github": "hbcraft"
+  }
+}

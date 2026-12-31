@@ -1,0 +1,15 @@
+{
+  "id": 21104,
+  "slug": "medium-findall",
+  "title": "FindAll",
+  "level": "medium",
+  "tags": [
+    "template-literal",
+    "string"
+  ],
+  "related": [],
+  "author": {
+    "name": "tunamagur0",
+    "github": "tunamagur0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": 114,
+  "slug": "hard-camelcase",
+  "title": "CamelCase",
+  "level": "hard",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [
+    612
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

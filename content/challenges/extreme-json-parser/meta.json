@@ -1,0 +1,12 @@
+{
+  "id": 6228,
+  "slug": "extreme-json-parser",
+  "title": "JSON Parser",
+  "level": "extreme",
+  "tags": [],
+  "related": [],
+  "author": {
+    "name": "Hydration",
+    "github": "hydrati"
+  }
+}

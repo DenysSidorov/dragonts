@@ -1,0 +1,14 @@
+{
+  "id": 462,
+  "slug": "extreme-currying-2",
+  "title": "Currying 2",
+  "level": "extreme",
+  "tags": [],
+  "related": [
+    17
+  ],
+  "author": {
+    "name": "Kim",
+    "github": "hubvue"
+  }
+}

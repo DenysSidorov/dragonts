@@ -1,0 +1,18 @@
+{
+  "id": 1097,
+  "slug": "medium-isunion",
+  "title": "IsUnion",
+  "level": "medium",
+  "tags": [
+    "union"
+  ],
+  "related": [
+    1042,
+    223,
+    4484
+  ],
+  "author": {
+    "name": "null",
+    "github": "bencor"
+  }
+}

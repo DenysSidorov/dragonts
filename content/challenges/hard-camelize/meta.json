@@ -1,0 +1,15 @@
+{
+  "id": 1383,
+  "slug": "hard-camelize",
+  "title": "Camelize",
+  "level": "hard",
+  "tags": [
+    "union",
+    "recursion"
+  ],
+  "related": [],
+  "author": {
+    "name": "Denis",
+    "github": "denchiklut"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": 147,
+  "slug": "hard-c-printf-parser",
+  "title": "C-printf Parser",
+  "level": "hard",
+  "tags": [
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Pig Fang",
+    "github": "g-plane"
+  }
+}

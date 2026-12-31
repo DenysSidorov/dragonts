@@ -1,0 +1,17 @@
+{
+  "id": 213,
+  "slug": "hard-vue-basic-props",
+  "title": "Vue Basic Props",
+  "level": "hard",
+  "tags": [
+    "vue",
+    "application"
+  ],
+  "related": [
+    6
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

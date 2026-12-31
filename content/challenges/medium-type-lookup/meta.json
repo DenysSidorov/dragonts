@@ -1,0 +1,15 @@
+{
+  "id": 62,
+  "slug": "medium-type-lookup",
+  "title": "Type Lookup",
+  "level": "medium",
+  "tags": [
+    "union",
+    "map"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

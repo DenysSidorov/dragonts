@@ -1,0 +1,19 @@
+{
+  "id": 31997,
+  "slug": "extreme-parameter-intersection",
+  "title": "Parameter Intersection",
+  "level": "extreme",
+  "tags": [
+    "parameters",
+    "array",
+    "variadic",
+    "optional",
+    "rest",
+    "intersection"
+  ],
+  "related": [],
+  "author": {
+    "name": "David Blass",
+    "github": "ssalbdivad"
+  }
+}

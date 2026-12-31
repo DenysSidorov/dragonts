@@ -1,0 +1,16 @@
+{
+  "id": 30178,
+  "slug": "hard-unique-items",
+  "title": "Unique Items",
+  "level": "hard",
+  "tags": [
+    "tuple",
+    "application",
+    "cif"
+  ],
+  "related": [],
+  "author": {
+    "name": "Evgeniy",
+    "github": "bgenia"
+  }
+}

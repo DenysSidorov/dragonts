@@ -1,0 +1,1 @@
+Дана строка s. Найдите в ней первый неповторяющийся символ и верните его индекс. Если такого нет, верните -1. (По мотивам [leetcode 387](https://leetcode.com/problems/first-unique-character-in-a-string/))

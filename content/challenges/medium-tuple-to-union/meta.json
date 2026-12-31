@@ -1,0 +1,21 @@
+{
+  "id": 10,
+  "slug": "medium-tuple-to-union",
+  "title": "Tuple to Union",
+  "level": "medium",
+  "tags": [
+    "infer",
+    "tuple",
+    "union"
+  ],
+  "related": [
+    11,
+    472,
+    730,
+    3188
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

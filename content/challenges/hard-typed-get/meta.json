@@ -1,0 +1,15 @@
+{
+  "id": 270,
+  "slug": "hard-typed-get",
+  "title": "Typed Get",
+  "level": "hard",
+  "tags": [
+    "utils",
+    "template-literal"
+  ],
+  "related": [],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

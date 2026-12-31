@@ -1,0 +1,17 @@
+{
+  "id": 16,
+  "slug": "medium-pop",
+  "title": "Pop",
+  "level": "medium",
+  "tags": [
+    "array"
+  ],
+  "related": [
+    14,
+    15
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

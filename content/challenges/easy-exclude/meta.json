@@ -1,0 +1,15 @@
+{
+  "id": 43,
+  "slug": "easy-exclude",
+  "title": "Exclude",
+  "level": "easy",
+  "tags": [
+    "built-in",
+    "union"
+  ],
+  "related": [],
+  "author": {
+    "name": "Zheeeng",
+    "github": "zheeeng"
+  }
+}

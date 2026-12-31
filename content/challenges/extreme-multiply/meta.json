@@ -1,0 +1,17 @@
+{
+  "id": 517,
+  "slug": "extreme-multiply",
+  "title": "Multiply",
+  "level": "extreme",
+  "tags": [
+    "math",
+    "template-literal"
+  ],
+  "related": [
+    476
+  ],
+  "author": {
+    "name": "null",
+    "github": "uid11"
+  }
+}

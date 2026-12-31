@@ -1,0 +1,18 @@
+{
+  "id": 32427,
+  "slug": "hard-unbox",
+  "title": "Unbox",
+  "level": "hard",
+  "tags": [
+    "utils",
+    "promise",
+    "function",
+    "tuple",
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "Julian Coy",
+    "github": "eXamadeus"
+  }
+}

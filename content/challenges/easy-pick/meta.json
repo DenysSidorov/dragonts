@@ -1,0 +1,17 @@
+{
+  "id": 4,
+  "slug": "easy-pick",
+  "title": "Pick",
+  "level": "easy",
+  "tags": [
+    "union",
+    "built-in"
+  ],
+  "related": [
+    3
+  ],
+  "author": {
+    "name": "Anthony Fu",
+    "github": "antfu"
+  }
+}

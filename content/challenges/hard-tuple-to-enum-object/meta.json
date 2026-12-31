@@ -1,0 +1,20 @@
+{
+  "id": 472,
+  "slug": "hard-tuple-to-enum-object",
+  "title": "Tuple to Enum Object",
+  "level": "hard",
+  "tags": [
+    "tuple",
+    "template-literal"
+  ],
+  "related": [
+    10,
+    11,
+    730,
+    3188
+  ],
+  "author": {
+    "name": "Ryo Hanafusa",
+    "github": "softoika"
+  }
+}

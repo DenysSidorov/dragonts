@@ -1,0 +1,16 @@
+{
+  "id": 3243,
+  "slug": "medium-flattendepth",
+  "title": "FlattenDepth",
+  "level": "medium",
+  "tags": [
+    "array"
+  ],
+  "related": [
+    459
+  ],
+  "author": {
+    "name": "jiangshan",
+    "github": "jiangshanmeta"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": 399,
+  "slug": "hard-tuple-filter",
+  "title": "Tuple Filter",
+  "level": "hard",
+  "tags": [
+    "tuple",
+    "infer"
+  ],
+  "related": [],
+  "author": {
+    "name": "Ryo Hanafusa",
+    "github": "softoika"
+  }
+}

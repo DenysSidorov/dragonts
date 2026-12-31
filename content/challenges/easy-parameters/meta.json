@@ -1,0 +1,16 @@
+{
+  "id": 3312,
+  "slug": "easy-parameters",
+  "title": "Parameters",
+  "level": "easy",
+  "tags": [
+    "infer",
+    "tuple",
+    "built-in"
+  ],
+  "related": [],
+  "author": {
+    "name": "midorizemi",
+    "github": "midorizemi"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": 925,
+  "slug": "extreme-assert-array-index",
+  "title": "Assert Array Index",
+  "level": "extreme",
+  "tags": [
+    "array"
+  ],
+  "related": [],
+  "author": {
+    "name": "null",
+    "github": "uid11"
+  },
+  "compilerOptions": {
+    "noUncheckedIndexedAccess": true
+  }
+}

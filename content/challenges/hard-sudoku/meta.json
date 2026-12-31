@@ -1,0 +1,17 @@
+{
+  "id": 31797,
+  "slug": "hard-sudoku",
+  "title": "Sudoku",
+  "level": "hard",
+  "tags": [
+    "union",
+    "array",
+    "tuple",
+    "game"
+  ],
+  "related": [],
+  "author": {
+    "name": "Bruno Ladeia",
+    "github": "BrunoLad"
+  }
+}
