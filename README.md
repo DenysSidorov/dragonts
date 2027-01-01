@@ -1,72 +1,58 @@
+<div align="center">
+
+<a href="https://dragonts.vercel.app"><img src="https://dragonts.vercel.app/og/home.png" alt="DragonTS: climb the TypeScript type system" width="720"></a>
+
 # DragonTS
 
-Learn the TypeScript type system by solving type challenges in the browser, with step-by-step explanations in thirteen languages.
+**Learn the TypeScript type system by solving puzzles in your browser.**<br>
+Free, nothing to install, no account needed.
 
-**[Open the site](https://dragonts.vercel.app)**
+### [▶ Start the first challenge](https://dragonts.vercel.app/en/challenges/warm-hello-world)
 
-> ### ⭐ Every star keeps the dragon flying
->
-> DragonTS is free, open source and made in spare time. Your star helps other developers find it and shows that the community needs it. Nothing gives more energy for new challenges and explanations.
->
-> **It takes one click: the Star button at the top of this page.** Thank you for climbing with us!
+[English](https://dragonts.vercel.app/en) · [Español](https://dragonts.vercel.app/es) · [Français](https://dragonts.vercel.app/fr) · [Português](https://dragonts.vercel.app/pt) · [हिन्दी](https://dragonts.vercel.app/hi) · [বাংলা](https://dragonts.vercel.app/bn) · [العربية](https://dragonts.vercel.app/ar) · [اردو](https://dragonts.vercel.app/ur) · [Українська](https://dragonts.vercel.app/uk) · [Русский](https://dragonts.vercel.app/ru) · [中文](https://dragonts.vercel.app/zh) · [日本語](https://dragonts.vercel.app/ja) · [한국어](https://dragonts.vercel.app/ko)
 
-- 78 challenges with a solution form the climb; 112 more wait for their first one. All are checked in the browser by the TypeScript compiler
-- Explanations in English, Spanish, French, Brazilian Portuguese, Hindi, Bengali, Arabic, Urdu, Ukrainian, Chinese, Russian, Korean and Japanese. Corrections to any language are welcome
-- A step-by-step view of how the compiler works out your own type, hints, a comparison of solutions, a skill map, ranks and rewards, and a challenge of the day
-- Progress is kept in the browser, or synced across devices after signing in with GitHub or Google
+⭐ **Like the idea? [Give DragonTS a star](https://github.com/DenysSidorov/dragonts)** so that other developers can find it.
 
-## Run it
+</div>
 
-Requires Node.js 22.18 or newer.
+## What is a type challenge?
 
-    npm install
-    npm run dev
+A small puzzle that you solve with types alone. For example, [build `Pick` yourself](https://dragonts.vercel.app/en/challenges/easy-pick):
 
-Accounts work locally out of the box: `npm run dev` keeps a private database in `.data/`. Delete that folder to start over. `npm run start:local` does the same for a production build.
+```ts
+// You get a template and tests…
+type MyPick<T, K> = any
 
-To use your own Postgres, copy `.env.example` to `.env`, fill it in, and run `node --env-file=.env scripts/migrate.ts` once. GitHub and Google sign-in work when their two variables are set; there are no passwords and no mail server.
+// …and replace `any` until every test passes.
+type MyPick<T, K extends keyof T> = { [P in K]: T[P] }
+```
 
-The dragon is a 3D model built in code (`src/lib/dragon-model.ts`), bent along its flight path in `src/lib/dragon-render.ts`. The logo is `public/logo.svg`. The mountains are drawn in `src/lib/mountain.ts`. All of it is original artwork.
+After a few of these, `keyof`, `infer`, mapped and conditional types stop looking like magic, both in library code and in your own.
 
-The interface follows the shadcn/ui conventions on Tailwind CSS and Base UI; design tokens are at the top of `src/app/globals.css`.
+## How it works
 
-## Send the first solution
+1. **Solve.** Write your answer in the browser. The real TypeScript compiler checks it against the tests.
+2. **Get unstuck.** Open a hint, then a second one, then the full explanation.
+3. **See why.** Watch step by step how the compiler works out your type, and compare your solution with others.
+4. **Climb.** 75+ challenges lead from warm-up to hard. Each one makes your dragon longer, and there are ranks, rewards and a challenge of the day.
 
-Open a challenge from the "Unexplored" part of the site and solve it. The site then offers to open a pull request on GitHub with the file filled in. No access to this repository is needed: GitHub makes a fork for you. Checks run in `.github/workflows/check.yml`, a maintainer reviews, and after the merge the challenge moves onto the climb by itself.
+Your progress stays in your browser. Sign in with GitHub if you want it on all your devices.
 
-## Add another solution
+<div align="center">
 
-One file per person: `content/alternatives/<challenge>/<your GitHub login>.ts`, code only. The site offers this after you solve a challenge that already has a solution. Names appear on the wall of authors after the merge.
+<a href="https://github.com/DenysSidorov/dragonts"><img src=".github/star.svg" alt="Every star keeps the dragon flying. Give DragonTS a star." width="720"></a>
 
-What contributions can do is limited on purpose. The site never sends anything itself. Raw HTML and `javascript:` links in explanations are dropped when pages are built, and `npm run check:content` rejects large files, hidden characters and files in the wrong place. Solutions are only type-checked, never run.
+**Free and made in spare time.** Your star helps others find it.<br>
+One click: the ⭐ **Star** button at the top of this page.
 
-## Add or improve an explanation
+</div>
 
-Explanations live in `content/solutions/<language>/<challenge>.md`: front matter, a section with the task, then a section with the explanation. The last code block should be the full solution. One-sentence ideas for the first hint are in `src/translations/locale/hints/<language>.json`.
+## Be the first to solve one
 
-    npm run check:content     # structure
-    npm run check:solutions   # every solution against its tests
+Many more challenges have no solution on the site yet. [Pick one](https://dragonts.vercel.app/en#frontier), solve it, and the site helps you send your answer as a pull request. After review your name appears on the [wall of authors](https://dragonts.vercel.app/en/authors).
 
-Solutions listed in `content/known-failures.json` no longer pass the current tests. Fixing one is a good first contribution: remove it from the list in the same pull request.
-
-Other checks: `npm test`, `npm run typecheck`, and `npm run build && npm run check:api`.
-
-## Languages
-
-`/` opens the language picked in the menu (cookie `dragonts_lang`, also saved in the account), then the first supported one from the browser's list, then English. Addresses with a language never redirect.
-
-To add a language: add it to `src/lib/locales.ts` and `src/lib/seo.ts` (and to `directionOf` in `locales.ts` if it is read from right to left), then translate the interface (`src/translations/locale/<language>.ts` and `names.ts` there), `src/translations/locale/hints/<language>.json`, `content/challenges/*/statement.<language>.md` and `content/solutions/<language>/`.
-
-Every change to a text or a feature goes into all languages in the same pull request. The compiler and `npm test` catch missing interface texts; `npm run check:content` lists challenge texts that still wait for a translation.
-
-## Reviews
-
-`.github/workflows/check.yml` tests every pull request with read-only access and no secrets. `scripts/check-pr.mjs` makes sure that people publish solutions only under their own name and points out changes outside `content/`. CodeRabbit (`.coderabbit.yaml`) adds comments. A maintainer always makes the decision.
-
-## Deploy
-
-On Vercel the `vercel-build` script updates the database and builds the site. Set the variables from `.env.example` for Production only: preview builds then run without a database and without accounts. `BETTER_AUTH_URL` is also the address used in the sitemap and in link previews.
+Corrections to explanations and translations are just as welcome. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to do that and how to run the site on your computer. Found a mistake? [Open an issue](https://github.com/DenysSidorov/dragonts/issues).
 
 ## License
 
-Code is [MIT](LICENSE). Explanations are CC BY 4.0. Challenges are MIT, by Anthony Fu and contributors. See [ATTRIBUTION.md](ATTRIBUTION.md).
+Code is [MIT](LICENSE), explanations are CC BY 4.0. The challenges and many explanations come from open-source projects: see [sources and licenses](ATTRIBUTION.md).
