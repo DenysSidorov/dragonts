@@ -18,6 +18,8 @@ export const generateStaticParams = () => LOCALES.map(lang => ({ lang }))
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: SITE, template: `%s · ${SITE}` },
+  // Public: proves to Google Search Console who owns the site. Keep it, or access to the reports is lost.
+  verification: { google: 'nmzLkTqua6HZtr4iDpQn8B1GZlRALP_iq3BfOCdiR7g' },
 }
 
 export default async function RootLayout({ children, params }: LayoutProps<'/[lang]'>) {
