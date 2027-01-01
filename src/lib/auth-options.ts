@@ -20,8 +20,6 @@ export const authOptions =
         secret: BETTER_AUTH_SECRET,
         baseURL: BETTER_AUTH_URL,
         socialProviders,
-        // Saved progress goes with the account ("on delete cascade" in scripts/migrate.ts).
-        user: { deleteUser: { enabled: true } },
         account: { encryptOAuthTokens: true },
         // Serverless instances share no memory, so attempts are counted in the database.
         rateLimit: { storage: 'database' },

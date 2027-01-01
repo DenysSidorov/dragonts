@@ -2,7 +2,7 @@
 import { Dialog } from '@base-ui/react/dialog'
 import { Menu } from '@base-ui/react/menu'
 import { createAuthClient } from 'better-auth/react'
-import { CloudOff, LogOut, Trash2, X } from 'lucide-react'
+import { CloudOff, LogOut, X } from 'lucide-react'
 import { useState } from 'react'
 import { forgetAccount, syncBeforeSignOut, useProgress } from '@/lib/progress-store'
 import type { Messages } from '@/lib/messages'
@@ -29,14 +29,6 @@ export function Account({ t }: { t: T }) {
     if (!error) forgetAccount()
   }
 
-  const [asking, setAsking] = useState(false)
-  const [deleteFailed, setDeleteFailed] = useState(false)
-  async function deleteAccount() {
-    const { error } = await client.deleteUser().catch(() => ({ error: true }))
-    setDeleteFailed(Boolean(error))
-    if (!error) { setAsking(false); forgetAccount() }
-  }
-
   if (!user) return signInEnabled ? <SignIn t={t} /> : null
   return (
     <>
@@ -59,24 +51,10 @@ export function Account({ t }: { t: T }) {
                   <LogOut size={16} aria-hidden="true" />{t.signOutAnyway}
                 </Menu.Item>
               )}
-              <Menu.Item onClick={() => { setDeleteFailed(false); setAsking(true) }} className="flex cursor-pointer items-center gap-2 rounded-md px-2.5 py-2 text-sm text-muted-foreground outline-none data-highlighted:bg-muted">
-                <Trash2 size={16} aria-hidden="true" />{t.delete}
-              </Menu.Item>
             </Menu.Popup>
           </Menu.Positioner>
         </Menu.Portal>
       </Menu.Root>
-      <Dialog.Root open={asking} onOpenChange={setAsking}>
-        <Dialog.Portal>
-          <Dialog.Backdrop className="backdrop" />
-          <Dialog.Popup className="popup dialog max-w-sm">
-            <Dialog.Title className="text-xl font-semibold tracking-tight">{t.delete}</Dialog.Title>
-            <Dialog.Description className="mt-1.5 text-sm text-muted-foreground">{t.confirm}</Dialog.Description>
-            {deleteFailed && <p role="alert" className="mt-3 text-sm text-primary">{t.deleteFailed}</p>}
-            <div className="mt-5 flex gap-2.5"><button className={button('primary')} onClick={deleteAccount}>{t.yes}</button><Dialog.Close className={button('outline')}>{t.no}</Dialog.Close></div>
-          </Dialog.Popup>
-        </Dialog.Portal>
-      </Dialog.Root>
     </>
   )
 }

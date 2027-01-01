@@ -13,7 +13,7 @@ export const zh: Messages = {
   fallback: '该讲解尚未翻译，当前显示英文版本。',
   outdated: '讲解写成后测试有所变化，最终代码已无法通过全部测试，但思路仍有参考价值。',
   guest: '进度保存在此浏览器中。',
-  account: { signIn: "登录", signOut: "退出登录", lead: "保存进度，在任何设备上继续。我们不会看到你的密码。", github: "使用 GitHub 继续", google: "使用 Google 继续", soon: "登录功能将在上线后开放，目前尚未接入。", failed: "出错了，请重试。", close: "关闭", syncError: "进度未能同步，但仍保存在此浏览器中。", unsaved: "未能将进度保存到账号。请检查网络后重试。如果仍要退出，未保存的题目记录将会丢失。", signOutAnyway: "仍要退出", delete: "删除账号", confirm: "删除账号和已保存的进度？此操作无法撤销。", yes: "删除", no: "取消", deleteFailed: "删除失败。请退出后重新登录再试。" },
+  account: { signIn: "登录", signOut: "退出登录", lead: "保存进度，在任何设备上继续。我们不会看到你的密码。", github: "使用 GitHub 继续", google: "使用 Google 继续", soon: "登录功能将在上线后开放，目前尚未接入。", failed: "出错了，请重试。", close: "关闭", syncError: "进度未能同步，但仍保存在此浏览器中。", unsaved: "未能将进度保存到账号。请检查网络后重试。如果仍要退出，未保存的题目记录将会丢失。", signOutAnyway: "仍要退出" },
   credits: { title: '来源与许可', intro: 'DragonTS 是基于开源作品的独立项目。', about: '想了解这门语言本身，请阅读{link}。', wikipedia: '维基百科', explanations: ['题解', '题解来自 Eugene Obrezkov（ghaiklor）及贡献者的 {work}，采用 {license} 许可。', '改动：转换为本站格式，翻译成更多语言，并在解法不再通过当前测试的地方添加了说明。提示以及 {alternatives} 中的文件是为 DragonTS 编写的。仓库中标有 {origin} 的文件由其 git 历史中的贡献者为 DragonTS 编写，采用相同许可。'], challenges: ['题目与测试', '来自 Anthony Fu 及贡献者的 {work}，采用 MIT 许可。'] },
   dragon: '每解出一题，龙就会变长。', theme: { toDark: '深色主题', toLight: '浅色主题' },
   steps: { title: '看看类型如何思考', text: '起初它像魔法，随后你会看到每一步：代入、遍历键、读取属性。每道题都在训练其中一招。', captions: ['调用类型', '代入参数', '遍历键', '读取属性类型'] },
@@ -34,7 +34,7 @@ export const zh: Messages = {
   auto: '输入时自动检查', check: '检查', edited: '代码已修改，准备好后点击“检查”。', checkedBy: '由 TypeScript 编译器在你的浏览器中检查', madeBy: '作者',
   rewards: { title: "奖励", next: "XP 可升至“{name}”", top: "最高等级", newRank: "新等级：{name}！", newBadge: "新奖励：{name}！", rankTitle: "新等级", badgeTitle: "新奖励", ownBadge: "你的奖励", lockedBadge: "尚未获得", more: "下一个", done: "太棒了！", close: "关闭", ranks: ["龙蛋", "幼龙", "少年龙", "飞行者", "喷火者", "古龙", "传说"], badges: { first: { name: "第一步", how: "解出一道题" }, easy: { name: "缓坡", how: "解出所有简单题" }, twenty: { name: "常客", how: "解出 20 道题" }, fifty: { name: "高海拔", how: "解出 50 道题" }, allskills: { name: "全套工具", how: "使用全部 9 种技巧" }, week: { name: "火焰一周", how: "连续 7 天解题" }, explorer: { name: "探索者", how: "解出一道本站尚无解法的题" }, summit: { name: "顶峰", how: "完成整个攀登" } } },
   seo: { solved: "{title}：TypeScript 类型题与解法", open: "{title}：TypeScript 类型题" },
-  privacy: { title: "隐私", lead: "DragonTS 尽可能少地收集数据。没有广告，也没有跟踪。", sections: [["没有账号时", "你的进度、草稿和设置都保存在浏览器中，不会发送给我们。"], ["有账号时", "当你使用 GitHub 或 Google 登录时，我们会收到你的姓名、电子邮箱和头像地址，并与已解题目、解题日期、所选语言以及登录技术数据（IP 地址、浏览器类型和加密的登录密钥）一起保存。我们不会看到你的密码。"], ["用途", "用于在你的所有设备上保留进度并保护账号。"], ["还有谁能看到", "我们不会出售或转让你的数据。数据保存在运行网站和数据库的公司：Vercel 和 Neon。GitHub 和 Google 知道你通过它们登录。"], ["Cookie", "一个 Cookie 用于保持登录状态，一个记住你选择的语言，另有短期 Cookie 用于保护登录过程。"], ["删除数据", "打开带有你姓名首字的菜单，选择“删除账号”。账号和进度会立即删除。你在 GitHub 上发布的解法仍由你自己管理。"], ["问题", "请通过 GitHub 上的项目页面联系作者。那里的 issue 是公开的，请勿填写个人信息。"]] },
+  privacy: { title: "隐私", lead: "DragonTS 尽可能少地收集数据。没有广告，也没有跟踪。", sections: [["没有账号时", "你的进度、草稿和设置都保存在浏览器中，不会发送给我们。"], ["有账号时", "当你使用 GitHub 或 Google 登录时，我们会收到你的姓名、电子邮箱和头像地址，并与已解题目、解题日期、所选语言以及登录技术数据（IP 地址、浏览器类型和加密的登录密钥）一起保存。我们不会看到你的密码。"], ["用途", "用于在你的所有设备上保留进度并保护账号。"], ["还有谁能看到", "我们不会出售或转让你的数据。数据保存在运行网站和数据库的公司：Vercel 和 Neon。GitHub 和 Google 知道你通过它们登录。"], ["Cookie", "一个 Cookie 用于保持登录状态，一个记住你选择的语言，另有短期 Cookie 用于保护登录过程。"], ["删除数据", "请通过 GitHub 上的项目页面联系作者，你的账号和进度会被删除。你在 GitHub 上发布的解法仍由你自己管理。"], ["问题", "请通过 GitHub 上的项目页面联系作者。那里的 issue 是公开的，请勿填写个人信息。"]] },
   language: '语言',
   levels: { warm: '热身', easy: '简单', medium: '中等', hard: '困难', extreme: '地狱' },
 }

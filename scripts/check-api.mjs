@@ -69,11 +69,12 @@ try {
   for (const path of ['sign-up/email', 'sign-in/email']) assert.ok((await auth(path, eve)).status >= 400, `${path} is open`)
   assert.equal((await db.query(`select 1 from "user" where email = $1`, [eve.email])).rows.length, 0)
 
-  // Deleting an account removes its progress and nothing else.
+  // People cannot delete accounts themselves. When the owner deletes one, its progress goes with it and nothing else does.
   const remove = headers => fetch(`${base}/api/auth/delete-user`, { method: 'POST', headers: { ...headers, 'content-type': 'application/json', origin: base }, body: '{}' })
-  assert.equal((await remove({})).status, 401)
   await save(bob, { 'easy-pick': late })
-  assert.equal((await remove(bob)).status, 200)
+  for (const headers of [{}, bob]) assert.ok((await remove(headers)).status >= 400, 'delete-user is open')
+  assert.equal((await (await fetch(`${base}/api/progress`, { headers: bob })).json()).user.id, 'bob')
+  await db.query(`delete from "user" where id = 'bob'`)
   assert.equal((await (await fetch(`${base}/api/progress`, { headers: bob })).json()).user, null)
   assert.deepEqual((await db.query('select distinct user_id from progress')).rows, [{ user_id: 'ann' }])
 

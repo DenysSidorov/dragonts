@@ -36,7 +36,7 @@ After a few of these, `keyof`, `infer`, mapped and conditional types stop lookin
 3. **See why.** Watch step by step how the compiler works out your type, and compare your solution with others.
 4. **Climb.** 75+ challenges lead from warm-up to hard. Each one makes your dragon longer, and there are ranks, rewards and a challenge of the day.
 
-Your progress stays in your browser. Sign in with GitHub if you want it on all your devices.
+Your progress stays in your browser. Sign in with GitHub or Google if you want it on all your devices.
 
 <div align="center">
 
